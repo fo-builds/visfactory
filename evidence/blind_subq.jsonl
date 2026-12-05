@@ -1,0 +1,60 @@
+{"id": "count_objects_easy_0", "family": "count_objects", "difficulty": "easy", "pred": "C", "gold": "A", "correct": false, "raw": "I can't answer that \u2014 no image was included in this conversa"}
+{"id": "count_objects_easy_1", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see an image in this message, so I can't count the r"}
+{"id": "count_objects_easy_2", "family": "count_objects", "difficulty": "easy", "pred": "A", "gold": "B", "correct": false, "raw": "No image was included in your message, so I can't count the "}
+{"id": "count_objects_easy_3", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "B", "correct": false, "raw": "I don't see an image in this conversation, so I can't count "}
+{"id": "count_objects_easy_4", "family": "count_objects", "difficulty": "easy", "pred": "C", "gold": "B", "correct": false, "raw": "I can't answer this one: no image was"}
+{"id": "count_objects_easy_5", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see an image in your message \u2014 please share the imag"}
+{"id": "count_objects_easy_6", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "C", "correct": false, "raw": "I don't see an image attached to your message, so I can't co"}
+{"id": "count_objects_easy_7", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "B", "correct": false, "raw": "I don't see an image in your message, so I can't count the g"}
+{"id": "count_objects_easy_8", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "A", "correct": false, "raw": "I don't see an image in this conversation, so I can't count "}
+{"id": "count_objects_easy_9", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "B", "correct": false, "raw": "I don't see any image in our conversation, so I can't count "}
+{"id": "count_objects_easy_10", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see an image in this conversation, so I can't count "}
+{"id": "count_objects_easy_11", "family": "count_objects", "difficulty": "easy", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see an image in this conversation, so I can't count "}
+{"id": "count_objects_medium_0", "family": "count_objects", "difficulty": "medium", "pred": null, "gold": "D", "correct": false, "raw": "rt1.0.t1n1MT4oFX5yylykk5/qK9fD8DgrfLWYplbWql7XgJC9ZpDDHl/DZ+"}
+{"id": "count_objects_medium_1", "family": "count_objects", "difficulty": "medium", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see an image in your message, so I can't count the g"}
+{"id": "count_objects_medium_2", "family": "count_objects", "difficulty": "medium", "pred": "D", "gold": "C", "correct": false, "raw": "I don't see an image in your message, so I can't count the o"}
+{"id": "count_objects_medium_3", "family": "count_objects", "difficulty": "medium", "pred": "D", "gold": "B", "correct": false, "raw": "I don't see an image in this message, so I can't count the g"}
+{"id": "count_objects_medium_4", "family": "count_objects", "difficulty": "medium", "pred": "C", "gold": "B", "correct": false, "raw": "I can't answer that: no image was included, and I can't proc"}
+{"id": "count_objects_medium_5", "family": "count_objects", "difficulty": "medium", "pred": "C", "gold": "B", "correct": false, "raw": "I can't answer that because no image was included in your me"}
+{"id": "count_objects_medium_6", "family": "count_objects", "difficulty": "medium", "pred": "D", "gold": "D", "correct": true, "raw": "I don't see any image in this conversation, so I can't count"}
+{"id": "count_objects_medium_7", "family": "count_objects", "difficulty": "medium", "pred": "D", "gold": "C", "correct": false, "raw": "I don't see an image in the conversation, so I can't count t"}
+{"id": "spatial_grid_easy_0", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.IwU8EAMlxGc9W45RLov0bha+YWq2DsDEeCE+6v9kbt80VraAf5FUtA"}
+{"id": "spatial_grid_easy_1", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "A", "correct": false, "raw": "rt1.0.Ol5YBrfYYYmnQuNvIdLN1ydyfJYqYJVqBLdXAaFtrpvzGxevKND2sm"}
+{"id": "spatial_grid_easy_2", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.ueepsZZ58hQRrgsIi7Ph9wR2wtSPAw+xe+9grxrDXCbwa6Uyzsnlx/"}
+{"id": "spatial_grid_easy_3", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.ntEpA7Vbe9+2GuZoQE8qOeW5JNwq4LYq0E19cY4Wu3ZLTdde5pZQBq"}
+{"id": "spatial_grid_easy_4", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "D", "correct": false, "raw": "rt1.0.3M9/zkikjD4zCrAhHpKzoNggbTpqBg74FN/orrTkkxswSvwLKPo8yZ"}
+{"id": "spatial_grid_easy_5", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "C", "correct": false, "raw": "rt1.0./HdorxR+Ko/kyoRaE3UKFImhEh9d1S9CrnUxIjcQPPdkVxl2MwZj0E"}
+{"id": "spatial_grid_easy_6", "family": "spatial_grid", "difficulty": "easy", "pred": "D", "gold": "A", "correct": false, "raw": "rt1.0.DlQ6cmbrjTuabB4b6Aor5KdbcfY/1CNPgDB9cTJfS7PHt7OQ4XB3h0"}
+{"id": "spatial_grid_easy_7", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "C", "correct": false, "raw": "rt1.0.S9QGTe2UVgMzHb6S2vh1YRPfGWiBb3fCFxzqwhTc8qpKOIXyjwYyhA"}
+{"id": "spatial_grid_easy_8", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "C", "correct": false, "raw": "rt1.0.5o/WgNcnVnwRfHX5mcVSC5vCIG9VQJItHZVduKSIxGptB3CmMKnHW0"}
+{"id": "spatial_grid_easy_9", "family": "spatial_grid", "difficulty": "easy", "pred": null, "gold": "D", "correct": false, "raw": "rt1.0.ivD4dujHcsqk3DOCCUqIQgTNbIAePfAUSXSLI9ztcMYLlfY072acg9"}
+{"id": "spatial_grid_easy_10", "family": "spatial_grid", "difficulty": "easy", "pred": "A", "gold": "A", "correct": true, "raw": "rt1.0.ABSAWNyj+NHF9U8yDbQMHlflC7fcuURhfFdwnEfX1KdqdgGILgtyIa"}
+{"id": "spatial_grid_easy_11", "family": "spatial_grid", "difficulty": "easy", "pred": "A", "gold": "A", "correct": true, "raw": "A"}
+{"id": "spatial_grid_medium_0", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.zQgVEAjXBZBa4GRe06RKcV37gmlcHNvXHQWC75/8DvA0uOmQnj6g7l"}
+{"id": "spatial_grid_medium_1", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.4HoL8caCD41FnVhODoDGEvpb2s0oXmKVG5eBrwv+wSdH3oxGq72ZyZ"}
+{"id": "spatial_grid_medium_2", "family": "spatial_grid", "difficulty": "medium", "pred": "C", "gold": "B", "correct": false, "raw": "rt1.0.cqz/M/+5BHksMYckSa+qjSX620sH/Y7zYd+queOQbF6Fvnq13V0+ir"}
+{"id": "spatial_grid_medium_3", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "A", "correct": false, "raw": "rt1.0.IoJH3Dd5f8EORdJZjIVMZx0oK6al9CwfxiDIUSJ//vxmTQ6nc5/hDf"}
+{"id": "spatial_grid_medium_4", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "A", "correct": false, "raw": "rt1.0.5OEkgg9YR8OQqnz0SdN8hMwS/43VupGYWSFq/y56DCejnIeXawbSt+"}
+{"id": "spatial_grid_medium_5", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "D", "correct": false, "raw": "rt1.0.6iSl+QLVNZuPNLgTt3gMztN2PQbyVQS/JmFUkSllPhSkMcq0lshKw4"}
+{"id": "spatial_grid_medium_6", "family": "spatial_grid", "difficulty": "medium", "pred": "A", "gold": "D", "correct": false, "raw": "A"}
+{"id": "spatial_grid_medium_7", "family": "spatial_grid", "difficulty": "medium", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.IjOYwU7y1H9+Lx0NTc1+ZL1pvlDLjHMxRUOPtatNFeSXvMDvBqoUXu"}
+{"id": "chart_value_easy_0a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "C", "correct": true, "raw": "I can't answer this one: no bar chart was included in your m"}
+{"id": "chart_value_easy_0b", "family": "chart_value", "difficulty": "easy", "pred": null, "gold": "C", "correct": false, "raw": "rt1.0.SrVJXE51G0+IjMtr+AJGnO2KqQC+1//Fk7H2vO8Ci17gC4KKKUiPM0"}
+{"id": "chart_value_easy_1a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't answer that: no bar chart was included in the conver"}
+{"id": "chart_value_easy_1b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't determine that without seeing the bar chart \u2014 no cha"}
+{"id": "chart_value_easy_2a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't see a bar chart in our conversation, so I can't dete"}
+{"id": "chart_value_easy_2b", "family": "chart_value", "difficulty": "easy", "pred": null, "gold": "D", "correct": false, "raw": "rt1.0.o4oC/2aSOytrNdoLmdnPRohh2ERLq4WszCn2f/HDwwgJ+PvlL0saGC"}
+{"id": "chart_value_easy_3a", "family": "chart_value", "difficulty": "easy", "pred": null, "gold": "A", "correct": false, "raw": "rt1.0.j7UjiQA8NLeHkyt8Jyen0Lz9hlh5cTohkqCUvMsiykeWnAEoDD6EJV"}
+{"id": "chart_value_easy_3b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't answer: no bar chart was included with the question,"}
+{"id": "chart_value_easy_4a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "B", "correct": false, "raw": "I can't answer this one: no bar chart was included in your m"}
+{"id": "chart_value_easy_4b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "B", "correct": false, "raw": "I can't answer that reliably: no bar chart was included in y"}
+{"id": "chart_value_easy_5a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "B", "correct": false, "raw": "I can't see the bar chart \u2014 no chart or data was included in"}
+{"id": "chart_value_easy_5b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "C", "correct": true, "raw": "I can't see a bar chart in this conversation, so I have no w"}
+{"id": "chart_value_easy_6a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't answer that: no bar chart was included in your messa"}
+{"id": "chart_value_easy_6b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "A", "correct": false, "raw": "C"}
+{"id": "chart_value_easy_7a", "family": "chart_value", "difficulty": "easy", "pred": "D", "gold": "B", "correct": false, "raw": "I don't see a bar chart in your message \u2014 no image or data w"}
+{"id": "chart_value_easy_7b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "A", "correct": false, "raw": "I can't see a bar chart in your message, so I can't determin"}
+{"id": "chart_value_easy_8a", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "D", "correct": false, "raw": "I can't answer this one: no bar chart was included in your m"}
+{"id": "chart_value_easy_8b", "family": "chart_value", "difficulty": "easy", "pred": null, "gold": "B", "correct": false, "raw": "rt1.0.eEo5F91OZCFX4zCJKg4DZOWVRHTTCpoPZj1RTpjAoDIACWANkOcY6B"}
+{"id": "chart_value_easy_9a", "family": "chart_value", "difficulty": "easy", "pred": null, "gold": "A", "correct": false, "raw": "rt1.0.ET14BusLjHo72Gm9ZBKnzs87lC6IwLixe65UdV7hfKx0xPXZHmkZg3"}
+{"id": "chart_value_easy_9b", "family": "chart_value", "difficulty": "easy", "pred": "C", "gold": "C", "correct": true, "raw": "I can't see any bar chart in your message \u2014 only the questio"}

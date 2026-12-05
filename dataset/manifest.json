@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-05T04:17:32+0000",
+  "generator_version": "0.1.0",
+  "n_tasks": 144,
+  "n_failed_verification": 0,
+  "families": {
+    "count_objects": {
+      "easy": 12,
+      "medium": 12,
+      "hard": 12
+    },
+    "spatial_grid": {
+      "easy": 12,
+      "medium": 12,
+      "hard": 12
+    },
+    "chart_value": {
+      "easy": 24,
+      "medium": 24,
+      "hard": 24
+    }
+  },
+  "tasks_failed": []
+}
