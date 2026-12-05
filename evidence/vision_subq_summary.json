@@ -1,0 +1,25 @@
+{
+  "model": "subq-savant-1.4 (vision)",
+  "n": 60,
+  "accuracy": 0.9667,
+  "by_family": {
+    "chart_value": {
+      "n": 20,
+      "acc": 1.0
+    },
+    "count_objects": {
+      "n": 20,
+      "acc": 1.0
+    },
+    "spatial_grid": {
+      "n": 20,
+      "acc": 0.9
+    }
+  },
+  "by_difficulty": {
+    "easy": 0.9773,
+    "hard": 0.9375
+  },
+  "unparseable": 2,
+  "chance": 0.25
+}

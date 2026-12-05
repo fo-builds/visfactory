@@ -99,3 +99,59 @@ def summarize(name, rows):
     return {"model": name, "n": n, "accuracy": round(acc, 4), "by_family": by_fam,
             "by_difficulty": by_diff, "unparseable": errors,
             "chance": round(1.0 / 4, 4)}
+
+
+def run_eval_parallel(name, base_url, api_key, model, tasks, with_image, workers=8, log_path=None):
+    """Threaded variant of run_eval for time-boxed runs."""
+    import concurrent.futures, threading
+    rows = []
+    lock = threading.Lock()
+    logf = open(log_path, "w") if log_path else None
+
+    def one(t):
+        try:
+            msgs = prompt_for(t, with_image=with_image)
+            out = chat(base_url, api_key, model, msgs, temperature=1.0)
+            text = (out["choices"][0]["message"]["content"] or "").strip()
+        except Exception as e:
+            text = f"__ERROR__ {e}"
+        pred = _letter_from(text, len(t["choices"]))
+        row = {"id": t["id"], "family": t["family"], "difficulty": t["difficulty"],
+               "pred": pred, "gold": "ABCD"[t["answer_index"]], "correct": pred == "ABCD"[t["answer_index"]],
+               "raw": text[:300]}
+        with lock:
+            rows.append(row)
+            if logf:
+                logf.write(json.dumps(row) + "\n"); logf.flush()
+        return row
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+        list(ex.map(one, tasks))
+    if logf:
+        logf.close()
+    acc = sum(r["correct"] for r in rows) / max(1, len(rows))
+    by_family = collections.defaultdict(list)
+    by_diff = collections.defaultdict(list)
+    for r in rows:
+        by_family[r["family"]].append(r["correct"])
+        by_diff[r["difficulty"]].append(r["correct"])
+    summary = {"model": name, "n": len(rows), "accuracy": round(acc, 4),
+               "by_family": {k: {"n": len(v), "acc": round(sum(v)/len(v), 4)} for k, v in sorted(by_family.items())},
+               "by_difficulty": {k: round(sum(v)/len(v), 4) for k, v in sorted(by_diff.items())},
+               "unparseable": sum(1 for r in rows if r["pred"] is None),
+               "chance": 0.25}
+    return summary, rows
+
+
+def _letter_from(text, n_choices):
+    if not text or text.startswith("__ERROR__"):
+        return None
+    t = text.strip().upper()
+    letters = "ABCD"[:n_choices]
+    for ch in t[:3]:
+        if ch in letters:
+            return ch
+    for ch in letters:
+        if ch in t:
+            return ch
+    return None
